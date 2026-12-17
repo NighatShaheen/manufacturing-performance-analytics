@@ -1,0 +1,721 @@
+Date,Machine,Shift,ScheduledMinutes,DowntimeMinutes,MainStopReason,UnitsProduced,DefectiveUnits
+2026-01-01,Machine A,Day,480,25,Cleaning,863,10
+2026-01-01,Machine A,Evening,480,7,Cleaning,913,12
+2026-01-01,Machine B,Day,480,31,Material delay,786,25
+2026-01-01,Machine B,Evening,480,7,Changeover,926,34
+2026-01-01,Machine C,Day,480,18,Changeover,839,18
+2026-01-01,Machine C,Evening,480,16,Adjustment,899,12
+2026-01-01,Machine D,Day,480,24,Material delay,853,19
+2026-01-01,Machine D,Evening,480,21,Adjustment,793,18
+2026-01-02,Machine A,Day,480,34,Changeover,858,20
+2026-01-02,Machine A,Evening,480,21,Material delay,802,11
+2026-01-02,Machine B,Day,480,6,Changeover,935,29
+2026-01-02,Machine B,Evening,480,9,Adjustment,918,15
+2026-01-02,Machine C,Day,480,19,Cleaning,829,9
+2026-01-02,Machine C,Evening,480,13,Changeover,857,16
+2026-01-02,Machine D,Day,480,10,Adjustment,900,17
+2026-01-02,Machine D,Evening,480,15,Adjustment,890,13
+2026-01-03,Machine A,Day,480,8,Changeover,836,12
+2026-01-03,Machine A,Evening,480,19,Changeover,850,22
+2026-01-03,Machine B,Day,480,11,Changeover,860,13
+2026-01-03,Machine B,Evening,480,6,Cleaning,912,36
+2026-01-03,Machine C,Day,480,32,Adjustment,766,12
+2026-01-03,Machine C,Evening,480,19,Cleaning,784,18
+2026-01-03,Machine D,Day,480,24,Material delay,804,22
+2026-01-03,Machine D,Evening,480,28,Changeover,874,13
+2026-01-04,Machine A,Day,480,6,Changeover,814,11
+2026-01-04,Machine A,Evening,480,9,Adjustment,880,9
+2026-01-04,Machine B,Day,480,24,Changeover,884,34
+2026-01-04,Machine B,Evening,480,10,Material delay,869,39
+2026-01-04,Machine C,Day,480,18,Material delay,872,20
+2026-01-04,Machine C,Evening,480,15,Material delay,881,9
+2026-01-04,Machine D,Day,480,24,Changeover,853,11
+2026-01-04,Machine D,Evening,480,15,Changeover,796,13
+2026-01-05,Machine A,Day,480,7,Material delay,926,21
+2026-01-05,Machine A,Evening,480,28,Material delay,889,24
+2026-01-05,Machine B,Day,480,34,Adjustment,831,30
+2026-01-05,Machine B,Evening,480,12,Material delay,917,16
+2026-01-05,Machine C,Day,480,24,Adjustment,901,14
+2026-01-05,Machine C,Evening,480,25,Material delay,800,9
+2026-01-05,Machine D,Day,480,16,Cleaning,857,22
+2026-01-05,Machine D,Evening,480,35,Changeover,815,11
+2026-01-06,Machine A,Day,480,7,Changeover,905,20
+2026-01-06,Machine A,Evening,480,25,Adjustment,779,15
+2026-01-06,Machine B,Day,480,19,Material delay,869,22
+2026-01-06,Machine B,Evening,480,23,Cleaning,896,36
+2026-01-06,Machine C,Day,480,35,Cleaning,804,16
+2026-01-06,Machine C,Evening,480,34,Cleaning,821,19
+2026-01-06,Machine D,Day,480,35,Material delay,856,17
+2026-01-06,Machine D,Evening,480,25,Material delay,898,11
+2026-01-07,Machine A,Day,480,16,Cleaning,829,17
+2026-01-07,Machine A,Evening,480,29,Adjustment,828,11
+2026-01-07,Machine B,Day,480,31,Adjustment,777,26
+2026-01-07,Machine B,Evening,480,29,Material delay,823,35
+2026-01-07,Machine C,Day,480,34,Material delay,772,11
+2026-01-07,Machine C,Evening,480,30,Adjustment,836,23
+2026-01-07,Machine D,Day,480,34,Changeover,792,20
+2026-01-07,Machine D,Evening,480,25,Changeover,870,8
+2026-01-08,Machine A,Day,480,12,Cleaning,866,19
+2026-01-08,Machine A,Evening,480,9,Changeover,896,20
+2026-01-08,Machine B,Day,480,5,Cleaning,842,34
+2026-01-08,Machine B,Evening,480,18,Changeover,796,22
+2026-01-08,Machine C,Day,480,26,Material delay,788,9
+2026-01-08,Machine C,Evening,480,22,Changeover,841,13
+2026-01-08,Machine D,Day,480,23,Material delay,840,12
+2026-01-08,Machine D,Evening,480,15,Material delay,887,18
+2026-01-09,Machine A,Day,480,13,Adjustment,895,17
+2026-01-09,Machine A,Evening,480,7,Adjustment,890,14
+2026-01-09,Machine B,Day,480,25,Adjustment,898,45
+2026-01-09,Machine B,Evening,480,18,Changeover,897,17
+2026-01-09,Machine C,Day,480,34,Material delay,812,19
+2026-01-09,Machine C,Evening,480,9,Adjustment,865,13
+2026-01-09,Machine D,Day,480,10,Changeover,843,22
+2026-01-09,Machine D,Evening,480,32,Adjustment,824,7
+2026-01-10,Machine A,Day,480,21,Changeover,782,16
+2026-01-10,Machine A,Evening,480,10,Adjustment,866,23
+2026-01-10,Machine B,Day,480,5,Adjustment,897,41
+2026-01-10,Machine B,Evening,480,32,Adjustment,830,28
+2026-01-10,Machine C,Day,480,23,Cleaning,818,16
+2026-01-10,Machine C,Evening,480,5,Adjustment,841,7
+2026-01-10,Machine D,Day,480,10,Adjustment,888,8
+2026-01-10,Machine D,Evening,480,28,Adjustment,891,22
+2026-01-11,Machine A,Day,480,6,Material delay,880,18
+2026-01-11,Machine A,Evening,480,32,Adjustment,778,9
+2026-01-11,Machine B,Day,480,29,Adjustment,890,43
+2026-01-11,Machine B,Evening,480,11,Adjustment,879,18
+2026-01-11,Machine C,Day,480,28,Cleaning,859,11
+2026-01-11,Machine C,Evening,480,14,Adjustment,874,8
+2026-01-11,Machine D,Day,480,17,Material delay,863,9
+2026-01-11,Machine D,Evening,480,13,Material delay,863,19
+2026-01-12,Machine A,Day,480,34,Cleaning,862,15
+2026-01-12,Machine A,Evening,480,22,Adjustment,840,10
+2026-01-12,Machine B,Day,480,9,Adjustment,841,31
+2026-01-12,Machine B,Evening,480,18,Changeover,877,40
+2026-01-12,Machine C,Day,480,6,Adjustment,908,24
+2026-01-12,Machine C,Evening,480,28,Changeover,870,15
+2026-01-12,Machine D,Day,480,29,Material delay,799,11
+2026-01-12,Machine D,Evening,480,28,Adjustment,890,19
+2026-01-13,Machine A,Day,480,26,Changeover,826,14
+2026-01-13,Machine A,Evening,480,12,Adjustment,908,11
+2026-01-13,Machine B,Day,480,6,Adjustment,916,31
+2026-01-13,Machine B,Evening,480,27,Cleaning,871,30
+2026-01-13,Machine C,Day,480,25,Adjustment,810,22
+2026-01-13,Machine C,Evening,480,34,Adjustment,789,18
+2026-01-13,Machine D,Day,480,8,Material delay,830,13
+2026-01-13,Machine D,Evening,480,7,Changeover,811,19
+2026-01-14,Machine A,Day,480,20,Adjustment,790,21
+2026-01-14,Machine A,Evening,480,9,Changeover,865,20
+2026-01-14,Machine B,Day,480,12,Adjustment,841,26
+2026-01-14,Machine B,Evening,480,25,Changeover,896,38
+2026-01-14,Machine C,Day,480,21,Cleaning,886,19
+2026-01-14,Machine C,Evening,480,27,Adjustment,866,7
+2026-01-14,Machine D,Day,480,14,Material delay,891,22
+2026-01-14,Machine D,Evening,480,12,Adjustment,811,18
+2026-01-15,Machine A,Day,480,15,Adjustment,806,14
+2026-01-15,Machine A,Evening,480,30,Material delay,782,6
+2026-01-15,Machine B,Day,480,24,Material delay,873,19
+2026-01-15,Machine B,Evening,480,7,Material delay,813,14
+2026-01-15,Machine C,Day,480,10,Material delay,886,16
+2026-01-15,Machine C,Evening,480,14,Changeover,799,9
+2026-01-15,Machine D,Day,480,8,Material delay,921,25
+2026-01-15,Machine D,Evening,480,6,Changeover,810,19
+2026-01-16,Machine A,Day,480,15,Adjustment,829,13
+2026-01-16,Machine A,Evening,480,20,Adjustment,829,11
+2026-01-16,Machine B,Day,480,17,Material delay,837,24
+2026-01-16,Machine B,Evening,480,28,Changeover,776,23
+2026-01-16,Machine C,Day,480,12,Material delay,908,11
+2026-01-16,Machine C,Evening,480,8,Material delay,895,21
+2026-01-16,Machine D,Day,480,7,Cleaning,905,24
+2026-01-16,Machine D,Evening,480,30,Changeover,886,16
+2026-01-17,Machine A,Day,480,19,Adjustment,850,11
+2026-01-17,Machine A,Evening,480,33,Cleaning,825,11
+2026-01-17,Machine B,Day,480,19,Material delay,892,44
+2026-01-17,Machine B,Evening,480,21,Material delay,798,35
+2026-01-17,Machine C,Day,480,10,Changeover,816,21
+2026-01-17,Machine C,Evening,480,24,Adjustment,807,9
+2026-01-17,Machine D,Day,480,20,Material delay,898,7
+2026-01-17,Machine D,Evening,480,5,Material delay,848,15
+2026-01-18,Machine A,Day,480,28,Material delay,806,11
+2026-01-18,Machine A,Evening,480,29,Adjustment,799,11
+2026-01-18,Machine B,Day,480,33,Material delay,883,32
+2026-01-18,Machine B,Evening,480,26,Material delay,888,25
+2026-01-18,Machine C,Day,480,25,Changeover,832,9
+2026-01-18,Machine C,Evening,480,30,Adjustment,834,23
+2026-01-18,Machine D,Day,480,5,Material delay,885,15
+2026-01-18,Machine D,Evening,480,11,Material delay,908,11
+2026-01-19,Machine A,Day,480,10,Material delay,812,16
+2026-01-19,Machine A,Evening,480,35,Adjustment,760,15
+2026-01-19,Machine B,Day,480,20,Cleaning,898,41
+2026-01-19,Machine B,Evening,480,24,Changeover,794,39
+2026-01-19,Machine C,Day,480,21,Adjustment,900,15
+2026-01-19,Machine C,Evening,480,30,Material delay,818,16
+2026-01-19,Machine D,Day,480,22,Adjustment,795,17
+2026-01-19,Machine D,Evening,480,26,Material delay,861,12
+2026-01-20,Machine A,Day,480,32,Material delay,771,14
+2026-01-20,Machine A,Evening,480,35,Adjustment,869,16
+2026-01-20,Machine B,Day,480,18,Adjustment,801,28
+2026-01-20,Machine B,Evening,480,24,Material delay,893,33
+2026-01-20,Machine C,Day,480,22,Material delay,853,11
+2026-01-20,Machine C,Evening,480,15,Material delay,899,14
+2026-01-20,Machine D,Day,480,10,Material delay,845,22
+2026-01-20,Machine D,Evening,480,21,Adjustment,824,8
+2026-01-21,Machine A,Day,480,33,Adjustment,767,17
+2026-01-21,Machine A,Evening,480,14,Changeover,846,8
+2026-01-21,Machine B,Day,480,22,Changeover,905,21
+2026-01-21,Machine B,Evening,480,16,Cleaning,915,13
+2026-01-21,Machine C,Day,480,19,Changeover,844,7
+2026-01-21,Machine C,Evening,480,31,Adjustment,779,10
+2026-01-21,Machine D,Day,480,7,Changeover,834,23
+2026-01-21,Machine D,Evening,480,5,Material delay,935,17
+2026-01-22,Machine A,Day,480,13,Changeover,824,14
+2026-01-22,Machine A,Evening,480,5,Cleaning,822,10
+2026-01-22,Machine B,Day,480,29,Adjustment,831,16
+2026-01-22,Machine B,Evening,480,10,Cleaning,906,41
+2026-01-22,Machine C,Day,480,20,Changeover,850,12
+2026-01-22,Machine C,Evening,480,22,Adjustment,854,20
+2026-01-22,Machine D,Day,480,16,Cleaning,884,24
+2026-01-22,Machine D,Evening,480,6,Cleaning,828,9
+2026-01-23,Machine A,Day,480,30,Material delay,803,17
+2026-01-23,Machine A,Evening,480,8,Changeover,811,10
+2026-01-23,Machine B,Day,480,9,Material delay,803,20
+2026-01-23,Machine B,Evening,480,20,Material delay,855,32
+2026-01-23,Machine C,Day,480,29,Changeover,871,20
+2026-01-23,Machine C,Evening,480,15,Changeover,879,21
+2026-01-23,Machine D,Day,480,26,Changeover,886,13
+2026-01-23,Machine D,Evening,480,16,Material delay,858,9
+2026-01-24,Machine A,Day,480,27,Adjustment,865,21
+2026-01-24,Machine A,Evening,480,31,Changeover,772,14
+2026-01-24,Machine B,Day,480,8,Changeover,891,42
+2026-01-24,Machine B,Evening,480,24,Cleaning,791,23
+2026-01-24,Machine C,Day,480,27,Material delay,792,12
+2026-01-24,Machine C,Evening,480,32,Cleaning,837,17
+2026-01-24,Machine D,Day,480,23,Adjustment,784,9
+2026-01-24,Machine D,Evening,480,13,Adjustment,852,15
+2026-01-25,Machine A,Day,480,11,Adjustment,855,22
+2026-01-25,Machine A,Evening,480,18,Cleaning,867,14
+2026-01-25,Machine B,Day,480,13,Adjustment,846,14
+2026-01-25,Machine B,Evening,480,14,Adjustment,914,36
+2026-01-25,Machine C,Day,480,7,Cleaning,916,18
+2026-01-25,Machine C,Evening,480,12,Cleaning,889,8
+2026-01-25,Machine D,Day,480,32,Cleaning,817,19
+2026-01-25,Machine D,Evening,480,25,Changeover,783,19
+2026-01-26,Machine A,Day,480,9,Adjustment,833,12
+2026-01-26,Machine A,Evening,480,30,Adjustment,773,8
+2026-01-26,Machine B,Day,480,16,Cleaning,899,27
+2026-01-26,Machine B,Evening,480,10,Changeover,809,31
+2026-01-26,Machine C,Day,480,18,Adjustment,837,21
+2026-01-26,Machine C,Evening,480,19,Material delay,887,19
+2026-01-26,Machine D,Day,480,10,Adjustment,819,10
+2026-01-26,Machine D,Evening,480,31,Adjustment,827,15
+2026-01-27,Machine A,Day,480,9,Changeover,881,17
+2026-01-27,Machine A,Evening,480,9,Changeover,906,21
+2026-01-27,Machine B,Day,480,32,Cleaning,877,43
+2026-01-27,Machine B,Evening,480,10,Adjustment,860,25
+2026-01-27,Machine C,Day,480,10,Material delay,817,10
+2026-01-27,Machine C,Evening,480,21,Changeover,795,14
+2026-01-27,Machine D,Day,480,14,Cleaning,908,25
+2026-01-27,Machine D,Evening,480,21,Changeover,807,9
+2026-01-28,Machine A,Day,480,22,Adjustment,875,24
+2026-01-28,Machine A,Evening,480,11,Changeover,912,10
+2026-01-28,Machine B,Day,480,16,Adjustment,799,25
+2026-01-28,Machine B,Evening,480,10,Cleaning,916,28
+2026-01-28,Machine C,Day,480,19,Cleaning,790,21
+2026-01-28,Machine C,Evening,480,12,Material delay,844,11
+2026-01-28,Machine D,Day,480,27,Cleaning,782,13
+2026-01-28,Machine D,Evening,480,24,Adjustment,888,13
+2026-01-29,Machine A,Day,480,15,Cleaning,816,15
+2026-01-29,Machine A,Evening,480,18,Cleaning,848,9
+2026-01-29,Machine B,Day,480,34,Material delay,827,38
+2026-01-29,Machine B,Evening,480,17,Changeover,890,21
+2026-01-29,Machine C,Day,480,23,Adjustment,794,10
+2026-01-29,Machine C,Evening,480,77,Sensor fault,775,10
+2026-01-29,Machine D,Day,480,15,Cleaning,815,9
+2026-01-29,Machine D,Evening,480,9,Changeover,876,20
+2026-01-30,Machine A,Day,480,30,Material delay,803,22
+2026-01-30,Machine A,Evening,480,31,Adjustment,836,21
+2026-01-30,Machine B,Day,480,13,Cleaning,872,35
+2026-01-30,Machine B,Evening,480,19,Adjustment,857,24
+2026-01-30,Machine C,Day,480,29,Adjustment,798,7
+2026-01-30,Machine C,Evening,480,78,Sensor fault,793,21
+2026-01-30,Machine D,Day,480,22,Adjustment,840,15
+2026-01-30,Machine D,Evening,480,19,Adjustment,874,13
+2026-01-31,Machine A,Day,480,15,Changeover,887,14
+2026-01-31,Machine A,Evening,480,13,Adjustment,877,12
+2026-01-31,Machine B,Day,480,18,Adjustment,876,23
+2026-01-31,Machine B,Evening,480,17,Material delay,826,35
+2026-01-31,Machine C,Day,480,31,Changeover,854,11
+2026-01-31,Machine C,Evening,480,90,Sensor fault,681,14
+2026-01-31,Machine D,Day,480,13,Material delay,921,23
+2026-01-31,Machine D,Evening,480,10,Changeover,813,15
+2026-02-01,Machine A,Day,480,14,Adjustment,888,7
+2026-02-01,Machine A,Evening,480,25,Material delay,856,20
+2026-02-01,Machine B,Day,480,26,Cleaning,845,15
+2026-02-01,Machine B,Evening,480,9,Changeover,916,41
+2026-02-01,Machine C,Day,480,17,Cleaning,917,14
+2026-02-01,Machine C,Evening,480,65,Sensor fault,743,11
+2026-02-01,Machine D,Day,480,28,Adjustment,890,22
+2026-02-01,Machine D,Evening,480,25,Cleaning,821,20
+2026-02-02,Machine A,Day,480,26,Cleaning,783,7
+2026-02-02,Machine A,Evening,480,14,Material delay,847,17
+2026-02-02,Machine B,Day,480,19,Changeover,907,14
+2026-02-02,Machine B,Evening,480,12,Adjustment,800,39
+2026-02-02,Machine C,Day,480,12,Cleaning,819,13
+2026-02-02,Machine C,Evening,480,70,Sensor fault,719,20
+2026-02-02,Machine D,Day,480,16,Changeover,901,15
+2026-02-02,Machine D,Evening,480,18,Material delay,804,20
+2026-02-03,Machine A,Day,480,29,Cleaning,805,21
+2026-02-03,Machine A,Evening,480,16,Adjustment,797,16
+2026-02-03,Machine B,Day,480,35,Material delay,854,23
+2026-02-03,Machine B,Evening,480,19,Changeover,883,18
+2026-02-03,Machine C,Day,480,17,Cleaning,915,17
+2026-02-03,Machine C,Evening,480,83,Sensor fault,782,20
+2026-02-03,Machine D,Day,480,17,Adjustment,856,21
+2026-02-03,Machine D,Evening,480,21,Changeover,898,19
+2026-02-04,Machine A,Day,480,14,Adjustment,828,16
+2026-02-04,Machine A,Evening,480,19,Changeover,826,10
+2026-02-04,Machine B,Day,480,15,Cleaning,847,18
+2026-02-04,Machine B,Evening,480,35,Changeover,877,44
+2026-02-04,Machine C,Day,480,6,Material delay,814,22
+2026-02-04,Machine C,Evening,480,114,Sensor fault,679,16
+2026-02-04,Machine D,Day,480,32,Adjustment,817,19
+2026-02-04,Machine D,Evening,480,18,Changeover,876,14
+2026-02-05,Machine A,Day,480,23,Adjustment,864,7
+2026-02-05,Machine A,Evening,480,6,Cleaning,848,15
+2026-02-05,Machine B,Day,480,27,Material delay,832,17
+2026-02-05,Machine B,Evening,480,5,Adjustment,902,41
+2026-02-05,Machine C,Day,480,17,Changeover,882,17
+2026-02-05,Machine C,Evening,480,64,Sensor fault,806,20
+2026-02-05,Machine D,Day,480,17,Adjustment,837,15
+2026-02-05,Machine D,Evening,480,21,Changeover,900,9
+2026-02-06,Machine A,Day,480,22,Adjustment,855,15
+2026-02-06,Machine A,Evening,480,21,Changeover,878,8
+2026-02-06,Machine B,Day,480,7,Cleaning,910,42
+2026-02-06,Machine B,Evening,480,23,Material delay,902,32
+2026-02-06,Machine C,Day,480,24,Changeover,837,10
+2026-02-06,Machine C,Evening,480,84,Sensor fault,739,15
+2026-02-06,Machine D,Day,480,15,Adjustment,815,8
+2026-02-06,Machine D,Evening,480,5,Changeover,835,17
+2026-02-07,Machine A,Day,480,23,Cleaning,851,11
+2026-02-07,Machine A,Evening,480,23,Adjustment,864,18
+2026-02-07,Machine B,Day,480,12,Cleaning,816,35
+2026-02-07,Machine B,Evening,480,17,Adjustment,791,16
+2026-02-07,Machine C,Day,480,19,Adjustment,880,19
+2026-02-07,Machine C,Evening,480,96,Sensor fault,724,17
+2026-02-07,Machine D,Day,480,8,Changeover,874,7
+2026-02-07,Machine D,Evening,480,22,Material delay,789,12
+2026-02-08,Machine A,Day,480,28,Changeover,823,13
+2026-02-08,Machine A,Evening,480,17,Adjustment,789,11
+2026-02-08,Machine B,Day,480,15,Changeover,918,34
+2026-02-08,Machine B,Evening,480,30,Material delay,871,32
+2026-02-08,Machine C,Day,480,31,Changeover,789,19
+2026-02-08,Machine C,Evening,480,110,Sensor fault,656,12
+2026-02-08,Machine D,Day,480,9,Adjustment,833,22
+2026-02-08,Machine D,Evening,480,8,Cleaning,907,21
+2026-02-09,Machine A,Day,480,19,Changeover,856,15
+2026-02-09,Machine A,Evening,480,16,Adjustment,913,24
+2026-02-09,Machine B,Day,480,22,Cleaning,865,17
+2026-02-09,Machine B,Evening,480,11,Adjustment,833,37
+2026-02-09,Machine C,Day,480,7,Cleaning,915,18
+2026-02-09,Machine C,Evening,480,109,Sensor fault,693,12
+2026-02-09,Machine D,Day,480,10,Changeover,800,17
+2026-02-09,Machine D,Evening,480,17,Changeover,912,15
+2026-02-10,Machine A,Day,480,9,Adjustment,928,21
+2026-02-10,Machine A,Evening,480,13,Material delay,895,8
+2026-02-10,Machine B,Day,480,6,Changeover,928,45
+2026-02-10,Machine B,Evening,480,23,Cleaning,818,19
+2026-02-10,Machine C,Day,480,31,Changeover,868,8
+2026-02-10,Machine C,Evening,480,98,Sensor fault,660,13
+2026-02-10,Machine D,Day,480,11,Adjustment,880,10
+2026-02-10,Machine D,Evening,480,31,Changeover,857,11
+2026-02-11,Machine A,Day,480,23,Changeover,818,17
+2026-02-11,Machine A,Evening,480,34,Changeover,801,13
+2026-02-11,Machine B,Day,480,19,Material delay,846,36
+2026-02-11,Machine B,Evening,480,18,Material delay,847,14
+2026-02-11,Machine C,Day,480,19,Cleaning,794,7
+2026-02-11,Machine C,Evening,480,63,Sensor fault,718,15
+2026-02-11,Machine D,Day,480,30,Material delay,784,18
+2026-02-11,Machine D,Evening,480,13,Cleaning,821,15
+2026-02-12,Machine A,Day,480,30,Changeover,821,8
+2026-02-12,Machine A,Evening,480,15,Changeover,921,12
+2026-02-12,Machine B,Day,480,31,Cleaning,841,29
+2026-02-12,Machine B,Evening,480,24,Changeover,882,28
+2026-02-12,Machine C,Day,480,25,Material delay,901,14
+2026-02-12,Machine C,Evening,480,98,Sensor fault,652,6
+2026-02-12,Machine D,Day,480,19,Adjustment,899,21
+2026-02-12,Machine D,Evening,480,5,Changeover,847,14
+2026-02-13,Machine A,Day,480,31,Adjustment,779,14
+2026-02-13,Machine A,Evening,480,21,Material delay,806,9
+2026-02-13,Machine B,Day,480,20,Adjustment,846,24
+2026-02-13,Machine B,Evening,480,18,Adjustment,914,29
+2026-02-13,Machine C,Day,480,14,Changeover,851,17
+2026-02-13,Machine C,Evening,480,103,Sensor fault,665,15
+2026-02-13,Machine D,Day,480,34,Cleaning,854,20
+2026-02-13,Machine D,Evening,480,31,Changeover,853,11
+2026-02-14,Machine A,Day,480,23,Material delay,809,14
+2026-02-14,Machine A,Evening,480,10,Changeover,862,8
+2026-02-14,Machine B,Day,480,18,Changeover,814,13
+2026-02-14,Machine B,Evening,480,20,Changeover,839,19
+2026-02-14,Machine C,Day,480,28,Material delay,792,16
+2026-02-14,Machine C,Evening,480,60,Sensor fault,744,11
+2026-02-14,Machine D,Day,480,25,Cleaning,862,9
+2026-02-14,Machine D,Evening,480,34,Adjustment,811,7
+2026-02-15,Machine A,Day,480,28,Adjustment,851,21
+2026-02-15,Machine A,Evening,480,6,Cleaning,902,24
+2026-02-15,Machine B,Day,480,28,Changeover,776,18
+2026-02-15,Machine B,Evening,480,11,Material delay,857,26
+2026-02-15,Machine C,Day,480,9,Cleaning,894,20
+2026-02-15,Machine C,Evening,480,70,Sensor fault,738,12
+2026-02-15,Machine D,Day,480,9,Changeover,868,11
+2026-02-15,Machine D,Evening,480,27,Cleaning,847,16
+2026-02-16,Machine A,Day,480,16,Adjustment,908,17
+2026-02-16,Machine A,Evening,480,8,Cleaning,855,18
+2026-02-16,Machine B,Day,480,7,Material delay,900,30
+2026-02-16,Machine B,Evening,480,30,Adjustment,853,24
+2026-02-16,Machine C,Day,480,16,Changeover,833,20
+2026-02-16,Machine C,Evening,480,76,Sensor fault,775,7
+2026-02-16,Machine D,Day,480,12,Cleaning,822,8
+2026-02-16,Machine D,Evening,480,22,Cleaning,857,15
+2026-02-17,Machine A,Day,480,18,Adjustment,842,14
+2026-02-17,Machine A,Evening,480,35,Changeover,859,18
+2026-02-17,Machine B,Day,480,26,Adjustment,826,35
+2026-02-17,Machine B,Evening,480,10,Adjustment,924,35
+2026-02-17,Machine C,Day,480,5,Changeover,868,12
+2026-02-17,Machine C,Evening,480,111,Sensor fault,651,17
+2026-02-17,Machine D,Day,480,35,Cleaning,879,8
+2026-02-17,Machine D,Evening,480,32,Changeover,813,19
+2026-02-18,Machine A,Day,480,15,Material delay,871,9
+2026-02-18,Machine A,Evening,480,13,Adjustment,833,18
+2026-02-18,Machine B,Day,480,20,Adjustment,834,26
+2026-02-18,Machine B,Evening,480,12,Adjustment,858,15
+2026-02-18,Machine C,Day,480,9,Cleaning,893,11
+2026-02-18,Machine C,Evening,480,92,Sensor fault,762,11
+2026-02-18,Machine D,Day,480,32,Changeover,854,22
+2026-02-18,Machine D,Evening,480,12,Material delay,823,19
+2026-02-19,Machine A,Day,480,23,Changeover,822,11
+2026-02-19,Machine A,Evening,480,20,Material delay,828,9
+2026-02-19,Machine B,Day,480,33,Material delay,774,31
+2026-02-19,Machine B,Evening,480,18,Material delay,831,28
+2026-02-19,Machine C,Day,480,18,Cleaning,851,8
+2026-02-19,Machine C,Evening,480,77,Sensor fault,698,8
+2026-02-19,Machine D,Day,480,16,Adjustment,918,23
+2026-02-19,Machine D,Evening,480,12,Adjustment,834,19
+2026-02-20,Machine A,Day,480,33,Changeover,791,20
+2026-02-20,Machine A,Evening,480,33,Changeover,873,11
+2026-02-20,Machine B,Day,480,5,Material delay,870,38
+2026-02-20,Machine B,Evening,480,20,Material delay,850,32
+2026-02-20,Machine C,Day,480,24,Cleaning,796,12
+2026-02-20,Machine C,Evening,480,109,Sensor fault,719,12
+2026-02-20,Machine D,Day,480,13,Cleaning,923,18
+2026-02-20,Machine D,Evening,480,7,Changeover,911,12
+2026-02-21,Machine A,Day,480,29,Adjustment,805,8
+2026-02-21,Machine A,Evening,480,5,Changeover,886,24
+2026-02-21,Machine B,Day,480,23,Changeover,853,37
+2026-02-21,Machine B,Evening,480,12,Adjustment,814,22
+2026-02-21,Machine C,Day,480,30,Material delay,838,7
+2026-02-21,Machine C,Evening,480,112,Sensor fault,626,11
+2026-02-21,Machine D,Day,480,11,Cleaning,926,10
+2026-02-21,Machine D,Evening,480,6,Changeover,898,15
+2026-02-22,Machine A,Day,480,16,Cleaning,880,15
+2026-02-22,Machine A,Evening,480,15,Material delay,802,18
+2026-02-22,Machine B,Day,480,16,Material delay,893,19
+2026-02-22,Machine B,Evening,480,22,Adjustment,843,25
+2026-02-22,Machine C,Day,480,29,Changeover,884,25
+2026-02-22,Machine C,Evening,480,117,Sensor fault,709,19
+2026-02-22,Machine D,Day,480,24,Adjustment,841,14
+2026-02-22,Machine D,Evening,480,14,Changeover,887,17
+2026-02-23,Machine A,Day,480,22,Cleaning,866,11
+2026-02-23,Machine A,Evening,480,14,Material delay,863,14
+2026-02-23,Machine B,Day,480,30,Changeover,857,19
+2026-02-23,Machine B,Evening,480,11,Material delay,819,24
+2026-02-23,Machine C,Day,480,8,Changeover,803,13
+2026-02-23,Machine C,Evening,480,90,Sensor fault,740,13
+2026-02-23,Machine D,Day,480,33,Changeover,846,16
+2026-02-23,Machine D,Evening,480,21,Adjustment,880,20
+2026-02-24,Machine A,Day,480,27,Material delay,834,12
+2026-02-24,Machine A,Evening,480,14,Changeover,902,11
+2026-02-24,Machine B,Day,480,35,Adjustment,850,39
+2026-02-24,Machine B,Evening,480,7,Material delay,898,28
+2026-02-24,Machine C,Day,480,20,Changeover,861,12
+2026-02-24,Machine C,Evening,480,90,Sensor fault,765,17
+2026-02-24,Machine D,Day,480,32,Material delay,830,10
+2026-02-24,Machine D,Evening,480,27,Changeover,864,18
+2026-02-25,Machine A,Day,480,14,Adjustment,825,7
+2026-02-25,Machine A,Evening,480,22,Adjustment,901,11
+2026-02-25,Machine B,Day,480,26,Changeover,800,33
+2026-02-25,Machine B,Evening,480,14,Cleaning,907,16
+2026-02-25,Machine C,Day,480,14,Cleaning,834,15
+2026-02-25,Machine C,Evening,480,67,Sensor fault,704,15
+2026-02-25,Machine D,Day,480,21,Material delay,842,21
+2026-02-25,Machine D,Evening,480,35,Changeover,824,17
+2026-02-26,Machine A,Day,480,32,Cleaning,870,7
+2026-02-26,Machine A,Evening,480,25,Cleaning,822,11
+2026-02-26,Machine B,Day,480,26,Changeover,791,22
+2026-02-26,Machine B,Evening,480,22,Adjustment,814,16
+2026-02-26,Machine C,Day,480,23,Cleaning,806,11
+2026-02-26,Machine C,Evening,480,115,Sensor fault,623,10
+2026-02-26,Machine D,Day,480,20,Cleaning,898,17
+2026-02-26,Machine D,Evening,480,12,Cleaning,800,8
+2026-02-27,Machine A,Day,480,7,Changeover,821,10
+2026-02-27,Machine A,Evening,480,18,Adjustment,820,20
+2026-02-27,Machine B,Day,480,29,Material delay,797,24
+2026-02-27,Machine B,Evening,480,7,Cleaning,895,36
+2026-02-27,Machine C,Day,480,7,Cleaning,823,8
+2026-02-27,Machine C,Evening,480,73,Sensor fault,790,18
+2026-02-27,Machine D,Day,480,25,Changeover,799,17
+2026-02-27,Machine D,Evening,480,15,Cleaning,814,18
+2026-02-28,Machine A,Day,480,21,Cleaning,792,21
+2026-02-28,Machine A,Evening,480,15,Adjustment,895,21
+2026-02-28,Machine B,Day,480,15,Cleaning,831,19
+2026-02-28,Machine B,Evening,480,11,Adjustment,798,27
+2026-02-28,Machine C,Day,480,15,Cleaning,906,9
+2026-02-28,Machine C,Evening,480,78,Sensor fault,766,13
+2026-02-28,Machine D,Day,480,26,Changeover,839,13
+2026-02-28,Machine D,Evening,480,16,Material delay,833,19
+2026-03-01,Machine A,Day,480,6,Cleaning,817,18
+2026-03-01,Machine A,Evening,480,32,Material delay,798,8
+2026-03-01,Machine B,Day,480,22,Cleaning,853,40
+2026-03-01,Machine B,Evening,480,6,Changeover,901,25
+2026-03-01,Machine C,Day,480,22,Changeover,846,12
+2026-03-01,Machine C,Evening,480,122,Sensor fault,698,7
+2026-03-01,Machine D,Day,480,31,Material delay,814,20
+2026-03-01,Machine D,Evening,480,13,Cleaning,851,8
+2026-03-02,Machine A,Day,480,35,Cleaning,792,8
+2026-03-02,Machine A,Evening,480,9,Changeover,871,9
+2026-03-02,Machine B,Day,480,35,Adjustment,861,18
+2026-03-02,Machine B,Evening,480,28,Material delay,780,28
+2026-03-02,Machine C,Day,480,33,Material delay,820,10
+2026-03-02,Machine C,Evening,480,64,Sensor fault,791,15
+2026-03-02,Machine D,Day,480,23,Cleaning,873,15
+2026-03-02,Machine D,Evening,480,33,Changeover,765,18
+2026-03-03,Machine A,Day,480,30,Material delay,861,19
+2026-03-03,Machine A,Evening,480,21,Changeover,802,8
+2026-03-03,Machine B,Day,480,35,Material delay,843,19
+2026-03-03,Machine B,Evening,480,29,Material delay,857,31
+2026-03-03,Machine C,Day,480,17,Changeover,906,16
+2026-03-03,Machine C,Evening,480,85,Sensor fault,673,15
+2026-03-03,Machine D,Day,480,18,Cleaning,843,12
+2026-03-03,Machine D,Evening,480,32,Material delay,804,18
+2026-03-04,Machine A,Day,480,22,Material delay,808,18
+2026-03-04,Machine A,Evening,480,19,Adjustment,906,20
+2026-03-04,Machine B,Day,480,27,Material delay,847,13
+2026-03-04,Machine B,Evening,480,18,Cleaning,794,14
+2026-03-04,Machine C,Day,480,22,Adjustment,872,23
+2026-03-04,Machine C,Evening,480,84,Sensor fault,757,12
+2026-03-04,Machine D,Day,480,31,Cleaning,790,14
+2026-03-04,Machine D,Evening,480,31,Changeover,850,10
+2026-03-05,Machine A,Day,480,7,Material delay,846,20
+2026-03-05,Machine A,Evening,480,7,Cleaning,929,16
+2026-03-05,Machine B,Day,480,29,Cleaning,785,24
+2026-03-05,Machine B,Evening,480,9,Material delay,809,35
+2026-03-05,Machine C,Day,480,32,Adjustment,863,21
+2026-03-05,Machine C,Evening,480,60,Sensor fault,779,13
+2026-03-05,Machine D,Day,480,7,Changeover,909,13
+2026-03-05,Machine D,Evening,480,31,Adjustment,854,15
+2026-03-06,Machine A,Day,480,17,Material delay,901,23
+2026-03-06,Machine A,Evening,480,16,Cleaning,812,20
+2026-03-06,Machine B,Day,480,26,Cleaning,899,21
+2026-03-06,Machine B,Evening,480,20,Adjustment,894,31
+2026-03-06,Machine C,Day,480,7,Cleaning,866,19
+2026-03-06,Machine C,Evening,480,109,Sensor fault,716,15
+2026-03-06,Machine D,Day,480,19,Changeover,802,7
+2026-03-06,Machine D,Evening,480,15,Cleaning,848,12
+2026-03-07,Machine A,Day,480,8,Adjustment,817,17
+2026-03-07,Machine A,Evening,480,32,Adjustment,864,14
+2026-03-07,Machine B,Day,480,14,Adjustment,828,41
+2026-03-07,Machine B,Evening,480,28,Changeover,831,26
+2026-03-07,Machine C,Day,480,21,Changeover,819,17
+2026-03-07,Machine C,Evening,480,103,Sensor fault,698,6
+2026-03-07,Machine D,Day,480,31,Changeover,857,20
+2026-03-07,Machine D,Evening,480,28,Changeover,887,19
+2026-03-08,Machine A,Day,480,35,Cleaning,841,15
+2026-03-08,Machine A,Evening,480,20,Changeover,854,14
+2026-03-08,Machine B,Day,480,31,Changeover,878,40
+2026-03-08,Machine B,Evening,480,26,Adjustment,871,44
+2026-03-08,Machine C,Day,480,12,Cleaning,901,7
+2026-03-08,Machine C,Evening,480,32,Cleaning,798,11
+2026-03-08,Machine D,Day,480,14,Material delay,818,15
+2026-03-08,Machine D,Evening,480,23,Adjustment,850,7
+2026-03-09,Machine A,Day,480,19,Adjustment,821,15
+2026-03-09,Machine A,Evening,480,31,Material delay,862,8
+2026-03-09,Machine B,Day,480,5,Cleaning,828,23
+2026-03-09,Machine B,Evening,480,25,Changeover,852,27
+2026-03-09,Machine C,Day,480,9,Cleaning,904,19
+2026-03-09,Machine C,Evening,480,19,Material delay,865,10
+2026-03-09,Machine D,Day,480,34,Adjustment,882,20
+2026-03-09,Machine D,Evening,480,12,Material delay,872,15
+2026-03-10,Machine A,Day,480,35,Material delay,846,8
+2026-03-10,Machine A,Evening,480,24,Material delay,885,10
+2026-03-10,Machine B,Day,480,8,Changeover,803,35
+2026-03-10,Machine B,Evening,480,34,Material delay,843,19
+2026-03-10,Machine C,Day,480,30,Cleaning,807,22
+2026-03-10,Machine C,Evening,480,35,Cleaning,783,14
+2026-03-10,Machine D,Day,480,13,Adjustment,806,19
+2026-03-10,Machine D,Evening,480,32,Material delay,887,18
+2026-03-11,Machine A,Day,480,29,Material delay,840,10
+2026-03-11,Machine A,Evening,480,29,Material delay,809,15
+2026-03-11,Machine B,Day,480,28,Adjustment,845,28
+2026-03-11,Machine B,Evening,480,13,Cleaning,802,28
+2026-03-11,Machine C,Day,480,5,Adjustment,825,15
+2026-03-11,Machine C,Evening,480,17,Changeover,814,11
+2026-03-11,Machine D,Day,480,19,Cleaning,799,20
+2026-03-11,Machine D,Evening,480,10,Adjustment,916,19
+2026-03-12,Machine A,Day,480,9,Cleaning,897,15
+2026-03-12,Machine A,Evening,480,30,Material delay,771,8
+2026-03-12,Machine B,Day,480,22,Adjustment,818,17
+2026-03-12,Machine B,Evening,480,25,Changeover,774,12
+2026-03-12,Machine C,Day,480,34,Adjustment,779,11
+2026-03-12,Machine C,Evening,480,14,Cleaning,798,11
+2026-03-12,Machine D,Day,480,25,Changeover,784,20
+2026-03-12,Machine D,Evening,480,9,Changeover,917,25
+2026-03-13,Machine A,Day,480,5,Adjustment,848,23
+2026-03-13,Machine A,Evening,480,18,Changeover,792,14
+2026-03-13,Machine B,Day,480,24,Changeover,902,32
+2026-03-13,Machine B,Evening,480,19,Material delay,815,20
+2026-03-13,Machine C,Day,480,35,Adjustment,854,23
+2026-03-13,Machine C,Evening,480,24,Adjustment,789,16
+2026-03-13,Machine D,Day,480,29,Cleaning,823,15
+2026-03-13,Machine D,Evening,480,31,Material delay,771,12
+2026-03-14,Machine A,Day,480,28,Adjustment,821,12
+2026-03-14,Machine A,Evening,480,26,Adjustment,884,12
+2026-03-14,Machine B,Day,480,26,Material delay,775,29
+2026-03-14,Machine B,Evening,480,34,Adjustment,767,15
+2026-03-14,Machine C,Day,480,33,Adjustment,838,17
+2026-03-14,Machine C,Evening,480,12,Changeover,862,13
+2026-03-14,Machine D,Day,480,10,Material delay,912,20
+2026-03-14,Machine D,Evening,480,10,Adjustment,901,16
+2026-03-15,Machine A,Day,480,21,Adjustment,890,15
+2026-03-15,Machine A,Evening,480,26,Cleaning,854,15
+2026-03-15,Machine B,Day,480,21,Changeover,839,16
+2026-03-15,Machine B,Evening,480,13,Cleaning,801,24
+2026-03-15,Machine C,Day,480,14,Material delay,853,12
+2026-03-15,Machine C,Evening,480,21,Cleaning,809,10
+2026-03-15,Machine D,Day,480,8,Material delay,854,17
+2026-03-15,Machine D,Evening,480,23,Cleaning,818,8
+2026-03-16,Machine A,Day,480,6,Cleaning,891,23
+2026-03-16,Machine A,Evening,480,28,Changeover,816,21
+2026-03-16,Machine B,Day,480,27,Material delay,786,15
+2026-03-16,Machine B,Evening,480,21,Changeover,908,29
+2026-03-16,Machine C,Day,480,10,Adjustment,831,16
+2026-03-16,Machine C,Evening,480,33,Adjustment,769,9
+2026-03-16,Machine D,Day,480,19,Changeover,851,21
+2026-03-16,Machine D,Evening,480,16,Changeover,872,14
+2026-03-17,Machine A,Day,480,13,Cleaning,819,12
+2026-03-17,Machine A,Evening,480,23,Cleaning,786,17
+2026-03-17,Machine B,Day,480,11,Material delay,814,26
+2026-03-17,Machine B,Evening,480,17,Adjustment,883,29
+2026-03-17,Machine C,Day,480,8,Adjustment,869,21
+2026-03-17,Machine C,Evening,480,16,Material delay,858,13
+2026-03-17,Machine D,Day,480,25,Material delay,891,10
+2026-03-17,Machine D,Evening,480,10,Material delay,853,22
+2026-03-18,Machine A,Day,480,19,Cleaning,844,8
+2026-03-18,Machine A,Evening,480,11,Adjustment,891,10
+2026-03-18,Machine B,Day,480,25,Material delay,785,22
+2026-03-18,Machine B,Evening,480,22,Cleaning,901,27
+2026-03-18,Machine C,Day,480,21,Material delay,800,14
+2026-03-18,Machine C,Evening,480,12,Adjustment,866,7
+2026-03-18,Machine D,Day,480,13,Material delay,848,7
+2026-03-18,Machine D,Evening,480,29,Changeover,891,20
+2026-03-19,Machine A,Day,480,29,Cleaning,870,12
+2026-03-19,Machine A,Evening,480,11,Material delay,906,13
+2026-03-19,Machine B,Day,480,15,Cleaning,811,15
+2026-03-19,Machine B,Evening,480,30,Changeover,861,22
+2026-03-19,Machine C,Day,480,5,Adjustment,817,14
+2026-03-19,Machine C,Evening,480,22,Cleaning,864,20
+2026-03-19,Machine D,Day,480,23,Adjustment,777,17
+2026-03-19,Machine D,Evening,480,7,Material delay,814,7
+2026-03-20,Machine A,Day,480,15,Adjustment,914,23
+2026-03-20,Machine A,Evening,480,21,Adjustment,863,20
+2026-03-20,Machine B,Day,480,10,Material delay,900,41
+2026-03-20,Machine B,Evening,480,18,Cleaning,881,36
+2026-03-20,Machine C,Day,480,30,Changeover,849,22
+2026-03-20,Machine C,Evening,480,23,Changeover,809,17
+2026-03-20,Machine D,Day,480,11,Changeover,850,12
+2026-03-20,Machine D,Evening,480,18,Cleaning,794,15
+2026-03-21,Machine A,Day,480,16,Material delay,917,22
+2026-03-21,Machine A,Evening,480,28,Material delay,892,12
+2026-03-21,Machine B,Day,480,14,Changeover,894,23
+2026-03-21,Machine B,Evening,480,24,Changeover,783,27
+2026-03-21,Machine C,Day,480,30,Adjustment,860,19
+2026-03-21,Machine C,Evening,480,18,Adjustment,911,20
+2026-03-21,Machine D,Day,480,17,Changeover,827,8
+2026-03-21,Machine D,Evening,480,24,Cleaning,815,14
+2026-03-22,Machine A,Day,480,35,Cleaning,861,15
+2026-03-22,Machine A,Evening,480,20,Material delay,899,11
+2026-03-22,Machine B,Day,480,18,Material delay,879,19
+2026-03-22,Machine B,Evening,480,15,Material delay,853,27
+2026-03-22,Machine C,Day,480,17,Adjustment,912,25
+2026-03-22,Machine C,Evening,480,22,Material delay,833,14
+2026-03-22,Machine D,Day,480,18,Adjustment,906,25
+2026-03-22,Machine D,Evening,480,19,Material delay,873,14
+2026-03-23,Machine A,Day,480,13,Cleaning,903,12
+2026-03-23,Machine A,Evening,480,15,Adjustment,798,12
+2026-03-23,Machine B,Day,480,28,Changeover,816,38
+2026-03-23,Machine B,Evening,480,11,Cleaning,829,41
+2026-03-23,Machine C,Day,480,31,Material delay,844,11
+2026-03-23,Machine C,Evening,480,21,Adjustment,853,20
+2026-03-23,Machine D,Day,480,33,Material delay,816,16
+2026-03-23,Machine D,Evening,480,31,Cleaning,834,17
+2026-03-24,Machine A,Day,480,10,Changeover,874,23
+2026-03-24,Machine A,Evening,480,8,Changeover,920,8
+2026-03-24,Machine B,Day,480,12,Cleaning,907,41
+2026-03-24,Machine B,Evening,480,13,Changeover,913,45
+2026-03-24,Machine C,Day,480,23,Changeover,792,14
+2026-03-24,Machine C,Evening,480,25,Adjustment,827,9
+2026-03-24,Machine D,Day,480,11,Material delay,810,9
+2026-03-24,Machine D,Evening,480,35,Adjustment,834,17
+2026-03-25,Machine A,Day,480,30,Adjustment,767,12
+2026-03-25,Machine A,Evening,480,35,Changeover,785,16
+2026-03-25,Machine B,Day,480,19,Changeover,881,23
+2026-03-25,Machine B,Evening,480,9,Adjustment,897,36
+2026-03-25,Machine C,Day,480,7,Adjustment,833,18
+2026-03-25,Machine C,Evening,480,7,Adjustment,891,22
+2026-03-25,Machine D,Day,480,21,Material delay,835,22
+2026-03-25,Machine D,Evening,480,29,Changeover,811,17
+2026-03-26,Machine A,Day,480,27,Cleaning,883,24
+2026-03-26,Machine A,Evening,480,9,Material delay,876,9
+2026-03-26,Machine B,Day,480,17,Material delay,900,13
+2026-03-26,Machine B,Evening,480,16,Changeover,877,15
+2026-03-26,Machine C,Day,480,19,Material delay,832,8
+2026-03-26,Machine C,Evening,480,29,Adjustment,836,10
+2026-03-26,Machine D,Day,480,12,Adjustment,879,13
+2026-03-26,Machine D,Evening,480,6,Adjustment,901,10
+2026-03-27,Machine A,Day,480,17,Material delay,913,18
+2026-03-27,Machine A,Evening,480,24,Cleaning,830,23
+2026-03-27,Machine B,Day,480,5,Material delay,828,33
+2026-03-27,Machine B,Evening,480,10,Cleaning,848,33
+2026-03-27,Machine C,Day,480,31,Cleaning,776,20
+2026-03-27,Machine C,Evening,480,15,Cleaning,893,15
+2026-03-27,Machine D,Day,480,16,Changeover,802,12
+2026-03-27,Machine D,Evening,480,29,Changeover,784,18
+2026-03-28,Machine A,Day,480,7,Cleaning,806,7
+2026-03-28,Machine A,Evening,480,17,Cleaning,901,20
+2026-03-28,Machine B,Day,480,9,Cleaning,881,18
+2026-03-28,Machine B,Evening,480,12,Adjustment,810,18
+2026-03-28,Machine C,Day,480,19,Changeover,820,10
+2026-03-28,Machine C,Evening,480,5,Adjustment,895,23
+2026-03-28,Machine D,Day,480,7,Changeover,907,15
+2026-03-28,Machine D,Evening,480,29,Changeover,827,11
+2026-03-29,Machine A,Day,480,30,Material delay,818,9
+2026-03-29,Machine A,Evening,480,25,Cleaning,856,13
+2026-03-29,Machine B,Day,480,19,Adjustment,900,36
+2026-03-29,Machine B,Evening,480,18,Changeover,794,36
+2026-03-29,Machine C,Day,480,7,Adjustment,863,22
+2026-03-29,Machine C,Evening,480,28,Changeover,801,18
+2026-03-29,Machine D,Day,480,34,Material delay,769,8
+2026-03-29,Machine D,Evening,480,32,Adjustment,783,21
+2026-03-30,Machine A,Day,480,13,Cleaning,923,14
+2026-03-30,Machine A,Evening,480,33,Changeover,777,7
+2026-03-30,Machine B,Day,480,34,Material delay,877,19
+2026-03-30,Machine B,Evening,480,19,Adjustment,793,17
+2026-03-30,Machine C,Day,480,5,Adjustment,880,24
+2026-03-30,Machine C,Evening,480,28,Changeover,883,15
+2026-03-30,Machine D,Day,480,20,Material delay,823,13
+2026-03-30,Machine D,Evening,480,31,Cleaning,766,17
+2026-03-31,Machine A,Day,480,5,Material delay,856,24
+2026-03-31,Machine A,Evening,480,10,Changeover,814,7
+2026-03-31,Machine B,Day,480,25,Changeover,881,18
+2026-03-31,Machine B,Evening,480,31,Adjustment,871,43
+2026-03-31,Machine C,Day,480,32,Material delay,825,10
+2026-03-31,Machine C,Evening,480,8,Cleaning,891,8
+2026-03-31,Machine D,Day,480,6,Cleaning,864,20
+2026-03-31,Machine D,Evening,480,7,Adjustment,869,19
