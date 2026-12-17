@@ -1,5 +1,7 @@
 # Manufacturing performance dashboard
+## Dashboard Preview
 
+![Manufacturing Performance Dashboard](dashboard.png)
 **Nighat Shaheen · Power BI · DAX · Q1 2026**
 
 Which machine should maintenance inspect first, and where should the quality team investigate defects? The two teams have different priorities. Machine C lost the most time, while Machine B had the highest defect rate despite having the best availability.
