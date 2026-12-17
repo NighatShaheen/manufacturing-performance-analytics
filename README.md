@@ -1,7 +1,7 @@
 # Manufacturing performance dashboard
 ## Dashboard Preview
 
-![Manufacturing Performance Dashboard](dashboard.png)
+![Manufacturing Performance Dashboard](dashboard.PNG)
 
 **Nighat Shaheen · Power BI · DAX · Q1 2026**
 
